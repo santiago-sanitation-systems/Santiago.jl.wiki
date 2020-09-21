@@ -8,11 +8,6 @@ using Santiago
 using Logging
 
 # -----------
-# 0) define log level
-
-global_logger(ConsoleLogger(stderr, Logging.Warn))
-
-# -----------
 # 1) Import technologies
 
 # we use the test data that come with the package
