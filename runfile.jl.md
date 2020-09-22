@@ -1,7 +1,7 @@
 ```julia
 
 import Pkg
-Pkg.activate(".")  #Edit test
+Pkg.activate(".")  
 Pkg.instantiate()
 
 using Santiago
