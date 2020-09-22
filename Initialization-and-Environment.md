@@ -1,1 +1,1 @@
-# Instructions on how to use .julia, the package manager and install Santiago packages
+Instructions on how to use .julia, the package manager and install Santiago packages
