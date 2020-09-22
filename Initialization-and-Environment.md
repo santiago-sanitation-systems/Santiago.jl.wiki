@@ -1,7 +1,7 @@
 ```Julia
 
 # Julia comes with a builtin package manager called "Pkg", which handles operations such as installing, updating and removing packages. 
-The package manager is initiated with the command `import Pkg` 
+The package manager is initiated with the command `import Pkg` <!--- comment --->
 
 import Pkg # Initiates the Package Manager to add, update or remove packages ? 
 Pkg.activate(".") # This activates the current directory as the active environment (where packages are added, removed and updated). Use 'pwd()' to evaluate current directory. Alternatively, '] activate' refers to the same command as 'pkg.activate'. If you press ']' in the Julia REPL, the Pkg REPL is called. In the brackets in front of the Pkg REPL the active directory is shown. For more visit: https://docs.julialang.org/en/v1/stdlib/Pkg/
