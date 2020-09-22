@@ -2,7 +2,7 @@
 
 ## Content
 
-### 1. Initialization and Environment
+### [[1. Initialization and Environment|Initialization and Environment]]
 
 ### 2. Import Technologies
 
