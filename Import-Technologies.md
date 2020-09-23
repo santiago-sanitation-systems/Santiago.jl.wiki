@@ -1,0 +1,1 @@
+Will refer to a more advanced guide for the input format of the technologies that are to be added manually. 
