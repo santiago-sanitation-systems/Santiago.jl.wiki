@@ -1,1 +1,0 @@
-[[Get started with Santiago | Get started with Santiago]]
