@@ -4,7 +4,7 @@
 
 ### [[1. Initialization and Environment|Initialization and Environment]]
 
-### 2. Import Technologies
+### [[2. Import Technologies|Import Technologies]]
 
 >#### 2.3 Basics
 >#### 2.4 Adding own technologies (advanced)
