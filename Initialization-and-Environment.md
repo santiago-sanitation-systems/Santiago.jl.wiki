@@ -15,10 +15,11 @@ At last, we call `using Santiago` and `using Logging` to load the packages "Sant
 (If `"ERROR: ArgumentError: Package Santiago not found in current path:"` occurs, try running 'Pkg.add("Santiago")' to install the Santiago package (note: "import Pkg" needs to be run first)).
 For more information visit the [[Pkg manager documentation|https://docs.julialang.org/en/v1/stdlib/Pkg/]].
 
-`import Pkg
-Pkg.activate(".")  
-Pkg.instantiate()
+Code from [[runfile|runfile.jl]]<!--reference might change-->
 
-using Santiago
-using Logging
-`
+`import Pkg`
+`Pkg.activate(".")`
+`Pkg.instantiate()`
+
+`using Santiago`
+`using Logging`
