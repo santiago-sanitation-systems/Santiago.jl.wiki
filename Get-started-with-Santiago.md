@@ -6,8 +6,8 @@
 
 ### [[2. Import Technologies|Import Technologies]]
 
->#### 2.3 Basics
->#### 2.4 Adding own technologies (advanced)
+>#### [[2.3 Basics|Import Technologies - Basic]]
+>#### [[2.4 Adding own technologies (advanced)|Import Technologies - Advanced]]
 
 ### 3. Build all Systems (very short, neccesary?)
 
