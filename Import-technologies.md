@@ -1,1 +1,0 @@
-Guide how to import technologies, will refer to a more advanced guide for the input format.
