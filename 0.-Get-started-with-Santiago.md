@@ -7,7 +7,7 @@
 ### [[2. Import Technologies|2. Import Technologies]] <!-- why is this displayed in red? -->
 
 >#### [[2.1 Basics|2.1 Import Technologies (Basic)]]
->#### [[2.2 Adding own technologies (advanced)|Import Technologies (Advanced)]]
+>#### [[2.2 Adding own technologies (advanced)|2.2 Import Technologies (Advanced)]]
 
 ### 3. Build all Systems (very short, neccesary?)
 
