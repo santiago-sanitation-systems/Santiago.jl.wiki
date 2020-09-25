@@ -8,7 +8,7 @@
 ### [[2. Defining the case|2. Defining the case]]
 
 
-### [[3. Import Technologies|2. Import Technologies]] <!-- why is this displayed in red? -->
+### [[3. Import Technologies|3. Import Technologies]] <!-- why is this displayed in red? -->
 
 >#### [[3.1 Basics|3.1 Import Technologies (Basic)]]
 >#### [[3.2 Adding own technologies (advanced)|3.2 Import Technologies (Advanced)]]
