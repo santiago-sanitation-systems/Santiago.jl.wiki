@@ -23,7 +23,7 @@
 
 ### [[8. Select Subsystems |8. Select Subsystems]]
 
-### [[9. Write Data Frame and Export CSV |9. Write Data Frame and Export as CSV]]
+### [[9. Write Data Frame and Export as CSV |9. Write Data Frame and Export as CSV]]
 
 ### [[10. Create a Visualization of Systems as PDF |10. Create a Visualization of Systems as PDF]]
 
