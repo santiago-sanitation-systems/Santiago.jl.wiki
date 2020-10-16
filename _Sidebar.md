@@ -4,6 +4,8 @@
 
 ### [[0. Get started with Santiago|0. Get started with Santiago]]
 
+>#### [[0.1 Installation|0.1 Installation]]
+
 
 ### [[1. Initialization and Environment|1. Initialization and Environment]]
 
