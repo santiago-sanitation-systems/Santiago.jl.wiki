@@ -2,6 +2,9 @@
 
 ## Content
 
+### [[0. Get started with Santiago|0. Get started with Santiago]]
+
+
 ### [[1. Initialization and Environment|1. Initialization and Environment]]
 
 
