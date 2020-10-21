@@ -33,3 +33,5 @@
 ### [[10. Create a Visualization of Systems as PDF |10. Create a Visualization of Systems as PDF]]
 
 ### [[11. Export to JSON|11. Export to JSON]]
+
+### [[12. Integration with Structured Decision Making (SMD)|12. Integration with Structured Decision Making (SDM)]]
