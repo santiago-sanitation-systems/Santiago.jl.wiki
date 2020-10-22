@@ -8,10 +8,10 @@
 
 >#### [[0.2 Best Practice Runfile|Best Practice Runfile]]
 
-### Input Files
 
 >### [[1. Initialization and Environment|1. Initialization and Environment]]
 
+### Input Files
 
 >### [[2. Defining the Case|2. Defining the case]]
 
