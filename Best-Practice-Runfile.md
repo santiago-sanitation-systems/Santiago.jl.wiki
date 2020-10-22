@@ -11,9 +11,13 @@ Pkg.instantiate()
 #Pkg.add("Santiago")
 #Pkg.add("JSON3")
 
-using Santiago  #If executed for the first time Santiago needs to be installed. 
-using JSON3     # Use `] add Santiago` or `] add Santiago` on line 6 and 7 to install.
-using Dates     # After this, run `using Santiago` to activate Santiago.
+# If executed for the first time Santiago needs to be installed.
+# Use `] add Santiago` or `Pkg.add("Santiago")` on line 6 to install.
+# After this, run `using Santiago` to activate Santiago.
+
+using Santiago   
+using JSON3     
+using Dates     
 
 # -----------
 # 0) Define parameters
