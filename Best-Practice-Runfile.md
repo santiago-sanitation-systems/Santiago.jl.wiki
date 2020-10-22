@@ -1,5 +1,5 @@
 # Best Practice Runfile
-The best practice runfile should help users execute _Santiago_ properly. It also contains all the code necessary to establish an input and output folder, install all packages and run _Santiago_ with all its functionalities.
+The best practice runfile should help users execute _Santiago_ properly. It contains all the code necessary to establish an input and output folder, download and install all packages and dependencies and run _Santiago_ with all its functionalities.
 
 ```Julia
 
