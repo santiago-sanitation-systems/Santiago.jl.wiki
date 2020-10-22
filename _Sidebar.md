@@ -8,10 +8,12 @@
 
 >#### [[0.2 Best Practice Runfile|Best Practice Runfile]]
 
-### [[1. Initialization and Environment|1. Initialization and Environment]]
+### Input Files
+
+>### [[1. Initialization and Environment|1. Initialization and Environment]]
 
 
-### [[2. Defining the Case|2. Defining the case]]
+>### [[2. Defining the Case|2. Defining the case]]
 
 
 ### [[3. Import Technologies|3. Import Technologies]] 
