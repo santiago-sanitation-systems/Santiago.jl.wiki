@@ -1,5 +1,5 @@
 # Best Practice Runfile
-
+The best practice runfile should help users execute _Santiago_ properly. It also contains all the code necessary to establish an input and output folder, install all packages and run _Santiago_ with all its functionalities.
 
 ```Julia
 
@@ -8,30 +8,53 @@ import Pkg
 Pkg.activate(".")  
 Pkg.instantiate()
 
-using Santiago
-using Logging
+#Pkg.add("Santiago")
+#Pkg.add("JSON3")
+
+using Santiago  #If executed for the first time Santiago needs to be installed. 
+using JSON3     # Use `] add Santiago` or `] add Santiago` on line 6 and 7 to install.
+using Dates     # After this, run `using Santiago` to activate Santiago.
 
 # -----------
 # 0) Define parameters
 
-global_logger(ConsoleLogger(stderr, Logging.Warn))
 
 runName = "uadd-test"
 outputFolder = "output/$(runName)"  
-if isdir(outputFolder)==false mkdir(outputFolder) end
+if isdir(outputFolder)==false mkpath(outputFolder) end   #Changed from 'mkdir' to 'mkpath'
 
-println("OutputFolder: $(outputFolder)")
+println("OutputFolder: $(outputFolder)")     
+
+# Create input directory 
+inputFolder = "input"  
+if isdir(inputFolder)==false mkpath(inputFolder) end   
+
+println("InputFolder: $(inputFolder)")     
+
+
 
 # -----------
-# 1) Import technologies
+# 1) Import technologies  
+ 
+# Download the latest version of the technology library
+
+url = "https://raw.githubusercontent.com/santiago-sanitation-systems/Sanitation-technology-library/master/technology_library.json"
+date = Dates.today()
+download(url, "input/technology_library_$date.json") 
+
+# copy input case file to input directory for modification
+cp(joinpath(pkgdir(Santiago), "test/example_case.json"),joinpath(inputFolder, "example_case.json"), force=false)
+
 
 # define input files
-#input_tech_file = joinpath(pkgdir(Santiago), "test/example_techs.json")
-input_tech_file = "input/uadd_test_v2.json"
+input_tech_file = "input/technology_library_$date.json" 
 println("Input technology file: $(input_tech_file)")
-#input_case_file = joinpath(pkgdir(Santiago), "test/example_case.json")
-input_case_file = "input/Casedata_Katarnyia_DS-small.json"
+input_case_file = "input/example_case.json"
 println("Input case file: $(input_case_file)")
+
+#MODIFY CASE INPUT ! JSON EDITOR
+
+
 
 #sources, additional_sources, techs = import_technologies(input_tech_file, input_case_file)
 sources, additional_sources, techs = import_technologies(input_tech_file, input_case_file);
@@ -71,11 +94,11 @@ allSys[1].properties
 
 # Inputs for different sources in kg/year/person equivalent.
 # See references below.
-input_masses = Dict("u3.dry.toilet" => Dict("phosphor" => 0.548,
+input_masses = Dict("Dry.toilet" => Dict("phosphor" => 0.548,
                                          "nitrogen" => 4.550,
                                          "totalsolids" => 32.12,
                                          "water" => 547.1),
-                    "u2.pour.flush" => Dict("phosphor" => 0.548,
+                    "Pour.flush" => Dict("phosphor" => 0.548,
                                          "nitrogen" => 4.55,
                                          "totalsolids" => 32.12,
                                          "water" => 1277.1),
@@ -132,7 +155,7 @@ CSV.write(joinpath(outputFolder, "$(runName)_mysystems.csv"), df)
 
 # create a subfolder
 
-if isdir("$outputFolder/plots/")==false mkdir("$outputFolder/plots/") end
+if isdir("$outputFolder/plots/")==false mkpath("$outputFolder/plots/") end
 
 # create a single pdf per system
 
