@@ -6,6 +6,7 @@
 
 >#### [[0.1 Installation|0.1 Installation]]
 
+>#### [[0.2 Best Practice Runfile|Best Practice Runfile]]
 
 ### [[1. Initialization and Environment|1. Initialization and Environment]]
 
