@@ -20,21 +20,21 @@
 
 >### [[5.3 Input Masses|5.3 Input Masses]]
 
-### [[6. System Builder |6. System Builder ]]
+### [[6. System Builder|6. System Builder ]]
 
-### [[7. Calculate and Update Systems |7. Calculate and Update Systems]]
+### [[7. Calculate and Update Systems|7. Calculate and Update Systems]]
 
-### [[8. Input Mass Flows |8. Input Mass Flows]]
+### [[8. Input Mass Flows|8. Input Mass Flows]]
 
-### [[9. Example to Extract Results |9. Example to Extract Results]]
+### [[9. Example to Extract Results|9. Example to Extract Results]]
 
-### [[10. Option Selector |10. Option Selector]]
+### [[10. Option Selector|10. Option Selector]]
 
 ### 11. Export
 
->### [[11.1 Export as CSV |11.1 Export as CSV]]
+>### [[11.1 Export as CSV|11.1 Export as CSV]]
 
->### [[11.2 Visualization of Systems as PDF |11.2 Visualization of Systems as PDF]]
+>### [[11.2 Visualization of Systems as PDF|11.2 Visualization of Systems as PDF]]
 
 >### [[11.3 Export as JSON|11.3 Export as JSON]]
 
