@@ -2,39 +2,40 @@
 
 ## Content
 
-### [[0. Get started with Santiago|0. Get started with Santiago]]
+### [[1. Content|1. Content]]
 
->#### [[0.1 Installation|0.1 Installation]]
+### [[2. Introduction|2. Introduction]]
 
->#### [[0.2 Best Practice Runfile|Best Practice Runfile]]
+### [[3. Installation and Best Practice Example|3. Installation and Best Practice Example]]
 
+>#### [[3.1 Best Practice Runfile|3.1 Best Practice Runfile]]
 
-### [[1. Initialization and Environment|1. Initialization and Environment]]
+### [[4. Initialization and Environment|4. Initialization and Environment]]
 
-### Input Files
+### 5. Input Files
 
->### [[2. Defining the Case|2. Defining the case]]
+>### [[5.1 Input Case File|5.1 Input Case File]]
 
+>### [[5.2 Technology Library|5.2 Technology Library]]
 
-### [[3. Import Technologies|3. Import Technologies]] 
+>### [[5.3 Input Masses|5.3 Input Masses]]
 
->#### [[3.1 Basics|3.1 Import Technologies (Basic)]]
->#### [[3.2 Adding own Technologies (Advanced)|3.2 Import Technologies (Advanced)]]
+### [[6. System Builder |6. System Builder ]]
 
-### [[4. Build all Systems |4. Build all Systems ]]
+### [[7. Calculate and Update Systems |7. Calculate and Update Systems]]
 
-### [[5. Calculate and Update Systems |5. Calculate and Update Systems]]
+### [[8. Input Mass Flows |8. Input Mass Flows]]
 
-### [[6. Input Mass Flows |6. Input Mass Flows]]
+### [[9. Example to Extract Results |9. Example to Extract Results]]
 
-### [[7. Example to Extract Results |7. Example to Extract Results]]
+### [[10. Option Selector |10. Option Selector]]
 
-### [[8. Select Subsystems |8. Select Subsystems]]
+### 11. Export
 
-### [[9. Write Data Frame and Export as CSV |9. Write Data Frame and Export as CSV]]
+>### [[11.1 Export as CSV |11.1 Export as CSV]]
 
-### [[10. Create a Visualization of Systems as PDF |10. Create a Visualization of Systems as PDF]]
+>### [[11.2 Visualization of Systems as PDF |11.2 Visualization of Systems as PDF]]
 
-### [[11. Export to JSON|11. Export to JSON]]
+>### [[11.3 Export as JSON|11.3 Export as JSON]]
 
-### [[12. Integration with Structured Decision Making (SMD)|12. Integration with Structured Decision Making (SDM)]]
+### [[12. Integration with Structured Decision Making (SDM)|12. Integration with Structured Decision Making (SDM)]]
