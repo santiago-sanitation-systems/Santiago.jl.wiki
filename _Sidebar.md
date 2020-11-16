@@ -12,7 +12,7 @@
 
 ### [[4. Initialization and Environment|4. Initialization and Environment]]
 
-### 5. Input Files
+### [[5. Input Files|5. Input Files]]
 
 >### [[5.1 Input Case File|5.1 Input Case File]]
 
