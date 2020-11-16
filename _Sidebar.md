@@ -22,7 +22,7 @@
 
 ### [[6. System Builder|6. System Builder ]]
 
-### [[7. Calculate and Update Systems|7. Calculate and Update Systems]]
+### [[7. Calculate and Update Technology and System Appropriateness Scores|7. Calculate and Update Systems]]
 
 ### [[8. Input Mass Flows|8. Input Mass Flows]]
 
