@@ -34,7 +34,7 @@
 
 >### [[11.1 Export as CSV|11.1 Export as CSV]]
 
->### [[11.2 Visualization of Systems as PDF|11.2 Visualization of Systems as PNG]]
+>### [[11.2 Visualization of Systems as PNG|11.2 Visualization of Systems as PNG]]
 
 >### [[11.3 Export as JSON|11.3 Export as JSON]]
 
