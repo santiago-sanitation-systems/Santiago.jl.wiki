@@ -22,22 +22,24 @@
 
 ### [[6. System Builder|6. System Builder ]]
 
-### [[7. Calculate and Update Systems|7. Calculate and Update Systems]]
+### [[7. Calculate and Update Technology Appropriateness|7. Calculate and Update Appropriateness]]
 
-### [[8. Calculate Mass Flows of Substances|8. Calculate Mass Flows of Substances]]
+### [[8. Calculate and Update Systems|8. Calculate and Update Systems]]
 
-### [[9. Example to Extract Results|9. Example to Extract Results]]
+### [[9. Calculate Mass Flows of Substances|9. Calculate Mass Flows of Substances]]
 
-### [[10. Option Selector|10. Option Selector]]
+### [[10. Example to Extract Results|10. Example to Extract Results]]
 
-### 11. Export
+### [[11. Option Selector|11. Option Selector]]
 
->### [[11.1 Export as CSV|11.1 Export as CSV]]
+### 12. Export
 
->### [[11.2 Visualization of Systems as PNG|11.2 Visualization of Systems as PNG]]
+>### [[12.1 Export as CSV|12.1 Export as CSV]]
 
->### [[11.3 Export as JSON|11.3 Export as JSON]]
+>### [[12.2 Visualization of Systems as PNG|12.2 Visualization of Systems as PNG]]
 
-### [[12. Integration with Structured Decision Making (SDM)|12. Integration with Structured Decision Making (SDM)]]
+>### [[12.3 Export as JSON|12.3 Export as JSON]]
 
-### [[13. Serialization and Algorithm Selection|13. Serialization and Algorithm Selection]]
+### [[13. Integration with Structured Decision Making (SDM)|13. Integration with Structured Decision Making (SDM)]]
+
+### [[14. Serialization and Algorithm Selection|14. Serialization and Algorithm Selection]]
