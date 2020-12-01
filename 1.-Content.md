@@ -22,7 +22,7 @@
 
 ### [[6. System Builder|6. System Builder ]]
 
-### [[7. Calculate and Update Technology Appropriateness|7. Calculate and Update Appropriateness]]
+### [[7. Calculate and Update Technology Appropriateness|7. Calculate and Update Technology Appropriateness]]
 
 ### [[8. Calculate and Update Systems|8. Calculate and Update Systems]]
 
