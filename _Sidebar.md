@@ -43,3 +43,5 @@
 ### [[13. Integration with Structured Decision Making (SDM)|13. Integration with Structured Decision Making (SDM)]]
 
 ### [[14. Serialization and Algorithm Selection|14. Serialization and Algorithm Selection]]
+
+### [[15. Data Analysis with R|15. Data Analysis with R]]
