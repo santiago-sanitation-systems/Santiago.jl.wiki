@@ -20,7 +20,7 @@
 
 >### [[5.3 Input Masses|5.3 Input Masses]]
 
-### [[6. System Builder|6. System Builder ]]
+### [[6. Build all valid System Configurations|6. Build all valid System Configurations]]
 
 ### [[7. Calculate and Update Technology Appropriateness|7. Calculate and Update Technology Appropriateness]]
 
