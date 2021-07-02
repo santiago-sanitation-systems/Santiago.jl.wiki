@@ -1,4 +1,4 @@
-# Welcome to Santiago!
+# Santiago Wiki
 
 ## Content
 
