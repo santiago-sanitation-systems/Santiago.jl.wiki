@@ -5,7 +5,7 @@
 ### [[1. Tutorial|1.-Tutorial]]
 >#### [[1.1 Installation and Environment Activation|1.1 Installation and Environment Activation]]
 >#### [[1.2 Input Files|1.2 Input Files]]
->#### [[1.3 Build all valid System Configurations|1.3 Build all valid System Configurations]]
+>#### [[1.3 Build all valid System Configurations|1.3.-Build-all-valid-System-Configurations]]
 >#### [[1.4 Calculate and Update Technology Appropriateness|1.4 Calculate and Update Technology Appropriateness]]
 >#### [[1.5 Calculate and Update System Appropriateness|1.5 Calculate and Update System Appropriateness]]
 >#### [[1.6 Calculate Mass Flows of Substances|1.6 Calculate Mass Flows of Substances]]
