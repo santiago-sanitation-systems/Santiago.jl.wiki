@@ -1,45 +1,36 @@
 # Santiago Wiki Content
 
-### [[1. Content|1. Content]]
+### [[Introduction|Home]]
 
-### [[2. Introduction|2. Introduction]]
+### [[1. Tutorial|1. Tutorial]]
+>#### [[1.1 Installation and Environment Activation|1.1 Installation and Environment Activation]]
+>#### [[1.2 Input Files|1.2 Input Files]]
+>#### [[1.3 Build all valid System Configuration|1.3 Build all valid System Configuration]]
+>#### [[1.4 Calculate and Update Technology Appropriateness|1.4 Calculate and Update Technology Appropriateness]]
+>#### [[1.5 Calculate and Update System Appropriateness|1.5 Calculate and Update System Appropriateness]]
+>#### [[1.6 Calculate Mass Flows of Substances|1.6 Calculate Mass Flows of Substances]]
+>#### [[1.7 Option Selector|1.7 Option Selector]]
+>#### Export
+>##### [[1.8.1 Export as CSV|1.8.1 Export as CSV]]
+>##### [[1.8.2 Visualization of Systems as PNG| Visualization of Systems as PNG]]
+>##### [[1.8.3 Export as JSON|1.8.3 Export as JSON]]
 
-### [[3. Installation and Best Practice Example|3. Installation and Best Practice Example]]
+### [[2. How-to Guides|2. How to Guides]]
+>#### [[2.1 How to Make Your Analysis Reproducible|2.1 How to Make Your Analysis Reproducible]]
+>#### [[2.2 How to Create Your Own Input Files|2.2 How to Create Your Own Input Files]]
+>#### [[2.3 How to Save and Reuse Results (serialization)|2.3 How to Save and Reuse Results (serialization)]]
+>#### [[2.4 How to Analyse the Data with R|2.4 How to Analyse the Data with R]]
+>#### [[2.5 How to Use Multi-Threading|2.5 How to Use Multi-Threading]]
+>#### [[2.6 How to Integrate Santiago with Structured Decision-Making (SDM)|2.6 How to Integrate Santiago with Structured Decision Making (SDM)]]
 
->#### [[3.1 Best Practice Runfile|3.1 Best Practice Runfile]]
+### [[3. Explanation|3. Explanation]]
+>#### [[3.1 Input Files|3.1 Input Files]]
+>#### [[3.2 System Builder|3.2 System Builder]]
+>#### [[3.3 Appropriateness Assessment|3.3 Appropriate Assessment]]
+>#### [[3.4 System Templates|3.4 System Templates]]
+>#### [[3.5 Mass Flows|3.5 Mass Flows]]
+>#### [[3.6 Option Selector|3.6 Option Selector]]
+>#### [[3.7 Technology Library Factsheet|3.7 Technology Library Factsheet]]
+>#### [[3.8 Integration with SDM|3.8 Integration with SDM]]
 
-### [[4. Initialization and Environment|4. Initialization and Environment]]
-
-### [[5. Input Files|5. Input Files]]
-
->### [[5.1 Input Case File|5.1 Input Case File]]
-
->### [[5.2 Technology Library|5.2 Technology Library]]
-
->### [[5.3 Input Masses|5.3 Input Masses]]
-
-### [[6. Build all valid System Configurations|6. Build all valid System Configurations]]
-
-### [[7. Calculate and Update Technology Appropriateness|7. Calculate and Update Technology Appropriateness]]
-
-### [[8. Calculate and Update Systems|8. Calculate and Update Systems]]
-
-### [[9. Calculate Mass Flows of Substances|9. Calculate Mass Flows of Substances]]
-
-### [[10. Example to Extract Results|10. Example to Extract Results]]
-
-### [[11. Option Selector|11. Option Selector]]
-
-### 12. Export
-
->### [[12.1 Export as CSV|12.1 Export as CSV]]
-
->### [[12.2 Visualization of Systems as PNG|12.2 Visualization of Systems as PNG]]
-
->### [[12.3 Export as JSON|12.3 Export as JSON]]
-
-### [[13. Integration with Structured Decision Making (SDM)|13. Integration with Structured Decision Making (SDM)]]
-
-### [[14. Serialization and Algorithm Selection|14. Serialization and Algorithm Selection]]
-
-### [[15. Data Analysis with R|15. Data Analysis with R]]
+### [[4. Reference Guide|4. Reference Guide]]
