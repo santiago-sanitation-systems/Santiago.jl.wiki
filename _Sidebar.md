@@ -2,7 +2,7 @@
 
 ### [[Introduction|Home]]
 
-### [[1. Tutorial|1. Tutorial]]
+### [[1. Tutorial|1.-Tutorial]]
 >#### [[1.1 Installation and Environment Activation|1.1 Installation and Environment Activation]]
 >#### [[1.2 Input Files|1.2 Input Files]]
 >#### [[1.3 Build all valid System Configuration|1.3 Build all valid System Configuration]]
@@ -10,10 +10,10 @@
 >#### [[1.5 Calculate and Update System Appropriateness|1.5 Calculate and Update System Appropriateness]]
 >#### [[1.6 Calculate Mass Flows of Substances|1.6 Calculate Mass Flows of Substances]]
 >#### [[1.7 Option Selector|1.7 Option Selector]]
->#### Export
->##### [[1.8.1 Export as CSV|1.8.1 Export as CSV]]
->##### [[1.8.2 Visualization of Systems as PNG| Visualization of Systems as PNG]]
->##### [[1.8.3 Export as JSON|1.8.3 Export as JSON]]
+>#### 1.8 Export
+>>##### [[1.8.1 Export as CSV|1.8.1 Export as CSV]]
+>>##### [[1.8.2 Visualization of Systems as PNG| Visualization of Systems as PNG]]
+>>##### [[1.8.3 Export as JSON|1.8.3 Export as JSON]]
 
 ### [[2. How-to Guides|2. How to Guides]]
 >#### [[2.1 How to Make Your Analysis Reproducible|2.1 How to Make Your Analysis Reproducible]]
