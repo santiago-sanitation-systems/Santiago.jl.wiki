@@ -3,7 +3,7 @@
 This Wiki comprises four main sections representing four different purposes or functions: 
 
 * [[1. Tutorial|1. Tutorial]]: learning-oriented resource providing a step-by-step guide on how to install and use the basics of the _Santiago.jl_ package for your calculations.
-* [[2. How-to Guides|2. How to Guides]]: goal-oriented resource providing answers to specidifc question that only a user with some experience could even formulate
+* [[2. How-to Guides|2. How to Guides]]: goal-oriented resource providing answers to specific questions that only users with some experience could even formulate
 * [[3. Explanation|3. Explanation]]: understanding-oriented documentation clarifying the concept of the software and to relax and step back from the software including the technology library documentation 
 * [[4. Reference Guide|4. Reference Guide]]: information-oriented and code-determined material furnishing technical descriptions of the machinery and how to operate it. It lists things like functions, fields, attributes and method from the _Santiago.jl_ package and set hot to use them.
 
