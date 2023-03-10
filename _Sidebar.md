@@ -28,7 +28,7 @@
 >#### [[3.5 Mass Flows|3.5 Mass Flows]]
 >#### [[3.6 Option Selector|3.6 Option Selector]]
 
-### [[4. Reference Guide|4. Reference Guide]]
+### 4. Reference Guide
 #### [[4.1 Technology Library Documentation|4.1 Technology Library Documentation]]
 #### [[4.2 Santiago Functions|4.2 Santiago Functions]]
 #### [[4.3 Other Relevant Methods|4.3 Other Relevant Methods]]
