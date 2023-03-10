@@ -33,4 +33,4 @@
 ### [[4. Reference Guide|4. Reference Guide]]
 #### [[4.1 Technology Library Documentation|4.1 Technology Library Documentation]]
 #### [[4.2 Santiago Functions|4.2 Santiago Functions]]
-#### [[4.3 Other Relevant Methods|4.2.2 Other Relevant Methods]]
+#### [[4.3 Other Relevant Methods|4.3 Other Relevant Methods]]
