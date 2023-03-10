@@ -27,8 +27,6 @@
 >#### [[3.4 System Templates|3.4 System Templates]]
 >#### [[3.5 Mass Flows|3.5 Mass Flows]]
 >#### [[3.6 Option Selector|3.6 Option Selector]]
->#### [[3.7 Technology Library Factsheet|3.7 Technology Library Factsheet]]
->#### [[3.8 Integration with SDM|3.8 Integration with SDM]]
 
 ### [[4. Reference Guide|4. Reference Guide]]
 #### [[4.1 Technology Library Documentation|4.1 Technology Library Documentation]]
