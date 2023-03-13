@@ -7,7 +7,7 @@ This Wiki comprises four main sections representing four different purposes or f
 * [[3. Explanation|3. Explanation]]: understanding-oriented documentation clarifying the concept of the software. It allows you to relax and step back from the software to get in-depth understanding of the process and includes the technology library documentation.
 * [[4. Reference Guide|4.1 Technology Library Documentation]]: information-oriented and code-determined material furnishing technical descriptions of the machinery and how to operate it. It lists things like functions, fields, attributes and method from the _Santiago.jl_ package and set hot to use them.
 
-### References and additional sources
+### References and Additional Sources
 * [Technology Library and its Documentation](https://github.com/santiago-sanitation-systems/Sanitation-technology-library) provide the underlying principles of the model itself
 * SaniChoice Step-by-Step Guide (in progress) (link to be added) suggests an way to integrate _Santiago_ in a structured decision-making (SDM) process
 
